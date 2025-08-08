@@ -1,10 +1,11 @@
-### Location:
-- Subdirectory: theme_name > templates
-
 # What are templates?
 - Templates are **HTML pages** that control how the page content appears.
 - You can create custom templates for different types of pages. For example, the CTRL+ALT+DH journal website has special templates for journal articles, news articles, and regular web pages.
 - You can also combine multiple templates into one.
+
+### Location:
+- Templates are located in the **theme directory** in a *subdirectory* called **templates.**
+- For example, CTRL+ALT+DH's template files are in custom_theme > templates
 
 ## Jinja
 - Jinja (now Jinja2) is a templating language used by Pelican to combine different components into a single page.
