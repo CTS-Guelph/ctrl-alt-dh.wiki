@@ -18,6 +18,7 @@ _To learn more about creating Jinja templates, see: [Jinja Documentation](https:
 - The blueprint or skeleton of a webpage, which will be filled with content from the child.
 - In the default Pelican theme, base.html is the standard parent template.
 - But a parent template can be _any template_ that another template builds upon or inserts information into using extends, includes, or block tags.
+
 **2. Child Template:**
 - Takes the parent template (like a blueprint for the webpage) and fills in and customizes the content.
 
