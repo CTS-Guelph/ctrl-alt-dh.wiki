@@ -1,19 +1,23 @@
-### Located:
+### Location:
 - Subdirectory: theme_name > templates
 
 # What are templates?
-- Page templates are design layouts that control how the page content appears.
+- Templates are **HTML pages** that control how the page content appears.
 - You can create custom templates for different types of pages. For example, the CTRL+ALT+DH journal website has special templates for journal articles, news articles, and regular web pages.
 - You can also combine multiple templates into one.
 
 ## Jinja
 - Jinja is a templating language used to combine different components into a single page.
 
+_To learn more about creating Jinja templates, see: [Jinja Documentation](https://jinja.palletsprojects.com/en/stable/templates/) and [Primer on Jinja Templating](https://realpython.com/primer-on-jinja-templating/)._
+
 ## Templating Hierarchy
 1. Parent Template:
-- base.html is a parent template, which child templates can build upon and customize.
+- The blueprint or skeleton of a webpage, which will be filled with content from the child.
+- In the default Pelican theme, base.html is the standard parent template.
+- But a parent template can be _any template_ that another template builds upon or inserts information into using extends, includes, or block tags.
 2. Child Template:
-- extends 
+- Takes the parent template (like a blueprint for the webpage) and fills in and customizes the content.
 
 # Types of Tags:
 
@@ -29,7 +33,9 @@ For example, the first line of the child template page.html is:
 
 ## Block Tags
 - Use {% block %} tags in _both_ the parent and child templates to indicate content that can be swapped out.
+
 _Note: Unlike extends tags, block tags need both an **opening and closing tag**._
+
 - For example, in base.html the empty {% block content %}{% endblock %} opening and closing tags indicate where information from the child templates can be added.
 
 
@@ -39,7 +45,7 @@ For example, the parent template base.html contains these empty tags:
 {% endblock %}
 ```
 - In the child template, these tags will be filled with additional information.
-For example, the child template page.html has filled this block with additional information:
+- For example, the child template page.html has filled this block with additional information:
 ```
 {% block content %}
   <section id="content" class="body">
@@ -70,12 +76,13 @@ For example, the child template page.html has filled this block with additional 
 - In Jinja, double curly brackets are used to *print the value* of the *variable* inside the brackets. As you'll see, the metadata categories and content are basically values, whose contents are printed using the double-bracket syntax.
 
 ## Metadata
-- To add article metadata, use the syntax {{ article.metadata.metadata_category }}, while making sure to swap metadata_category with the actual category name.
+- To add article metadata, use the syntax {{ article.metadata.metadata_category }}, making sure to swap metadata_category with the actual category name.
 - Note: you can embed print statements within HMTL.
-- For example, here's how to print the value of the metadata category bio.
+- For example, here's how to print the value of the metadata category bio:
 ```
 <div class="bio"><h3>Author Biography:</h3> <p>{{ article.metadata.bio }}</p></div>
 ```
 
 ## Content
-- To add article content, use the syntax {{ article.content }}
+- In Markdown files, the written content is everything below the space after the metadata.
+- To add article content to your template, use the syntax {{ article.content }}
