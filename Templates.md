@@ -87,4 +87,7 @@ For example, the parent template base.html contains these empty tags:
 
 ## Content
 - In Markdown files, the written content is everything below the space after the metadata.
-- To add article content to your template, use the syntax {{ article.content }}
+- To add article content to your template, use this syntax:
+```
+{{ article.content }}
+```
