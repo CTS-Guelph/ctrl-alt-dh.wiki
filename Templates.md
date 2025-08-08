@@ -7,7 +7,9 @@
 - You can also combine multiple templates into one.
 
 ## Jinja
-- Jinja is a templating language used to combine different components into a single page.
+- Jinja (now Jinja2) is a templating language used by Pelican to combine different components into a single page.
+- There are different templating languages (e.g. Jekyll uses Liquid).
+- The benefit of Jinja is that it's closely integrated with Python and offers a great deal of flexibility compared to Liquid. You can even execute full Python expressions!
 
 _To learn more about creating Jinja templates, see: [Jinja Documentation](https://jinja.palletsprojects.com/en/stable/templates/) and [Primer on Jinja Templating](https://realpython.com/primer-on-jinja-templating/)._
 
