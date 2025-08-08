@@ -1,0 +1,18 @@
+## Pelican
+- [Installing Pelican](https://docs.getpelican.com/en/latest/install.html)
+- [Official Documentation](https://docs.getpelican.com/en/latest/)
+
+## Jinja2
+- [Official Documentation](https://jinja.palletsprojects.com/en/stable/templates/)
+- [Primer on Templating with Jinja2](https://realpython.com/primer-on-jinja-templating/) by Philipp Acsany 
+
+## Markdown
+- [Markdown Guide](https://www.markdownguide.org/)
+- [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
+
+## GitHub
+- [Installing GitHub Desktop](https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop)
+- [Getting Started with GitHub Desktop](https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop)
+
+## GitPages
+- [Quickstart Guide](https://docs.github.com/en/pages/quickstart)
