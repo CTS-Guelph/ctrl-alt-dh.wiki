@@ -1,7 +1,7 @@
-## Located:
+### Located:
 - Subdirectory: theme_name > templates
 
-## What are templates?
+# What are templates?
 - Page templates are design layouts that control how the page content appears.
 - You can create custom templates for different types of pages. For example, the CTRL+ALT+DH journal website has special templates for journal articles, news articles, and regular web pages.
 - You can also combine multiple templates into one.
@@ -14,6 +14,8 @@
 - base.html is a parent template, which child templates can build upon and customize.
 2. Child Template:
 - extends 
+
+# Types of Tags:
 
 ## Extends Tags
 - Place an {% extends %} tag at the top of a child template to indicate its parent.
@@ -49,17 +51,31 @@ For example, the child template page.html has filled this block with additional 
 {% endblock %}
 ```
 
-
 ## Include Tags
-- Combine 
-**Syntax:** curly brackets + percentage + include + .html file + percentage + curly brackets
-- {% include filename.html  %}
+- You can also use {% include %} tags to add template within a template.
+- For instance, the template article.html includes additional templates for the article info and citation information.
+```
+<div class="entry-content">
+  {% include 'article_infos.html' %}
+  {% include 'article_citation.html' %}
+  {{ article.content }}
+</div>
+```
 
-## Markdown
-- Layouts are combined with Markdown pages (.md files).
-- This is where the page content will appear.
+# Adding Page Metadata and Content
 
-**Syntax:**
-- {{ article.content }}
+### Markdown
+- Templates are combined with Markdown pages (.md files).
+- You can grab specific metadata or content from a page or post (e.g. title, authors, date, etc.)
+- In Jinja, double curly brackets are used to *print the value* of the *variable* inside the brackets. As you'll see, the metadata categories and content are basically values, whose contents are printed using the double-bracket syntax.
 
+## Metadata
+- To add article metadata, use the syntax {{ article.metadata.metadata_category }}, while making sure to swap metadata_category with the actual category name.
+- Note: you can embed print statements within HMTL.
+- For example, here's how to print the value of the metadata category bio.
+```
+<div class="bio"><h3>Author Biography:</h3> <p>{{ article.metadata.bio }}</p></div>
+```
 
+## Content
+- To add article content, use the syntax {{ article.content }}
