@@ -60,20 +60,22 @@ Title: Welcome to CTRL+ALT+DH!
 template: splash.html
 ```
 
-2. **Slug:** the string of URL text after the domain name, used to identify an individual page. In Pelican, the default slug is the title, but you can override this setting with a custom, more readable one by defining a slug.
+2. **Slug:** the string of URL text after the domain name, used to identify an individual page.
+- In Pelican, the default slug is the title, but you can override this setting with a custom, more readable one by defining a slug.
 ```
 Title: Issue 2 Introduction: Digital Waste
 Slug: intro-issue2
 ```
 
-3. **URL:** controls how users navigate the website, specifically by setting the URL path relative to the site root. In the example below, the Welcome page is set at the home page, which appears at the root of the site.
+3. **URL:** controls how users navigate the website, specifically by setting the URL path relative to the site root.
+- In the example below, the Welcome page is set at the home page, which appears at the root of the site.
 ```
 Title: Welcome to CTRL+ALT+DH!
 template: splash.html
 URL: /
-save_as: index.html
 ```
-4. **save_as**: controls how the file is saved when Pelican generates the final HTML pages in the output folder. In the same example above, the Welcome page is written as output/index.html.
+4. **save_as**: controls how the file is saved when Pelican generates the final HTML pages in the output folder.
+- In the same example, the Welcome page is written as output/index.html.
 
 ```
 Title: Welcome to CTRL+ALT+DH!
@@ -81,14 +83,15 @@ template: splash.html
 URL: /
 save_as: index.html
 ```
-5. **status: hidden**: hides the page from menus and feeds. For example, if you do not want the welcome page to show up as a separate menu category, you can set the status as hidden.
+5. **status: hidden**: hides the page from menus and feeds.
+- For example, if you do not want the welcome page to show up as a separate menu category, you can set the status as hidden.
 
 ```
 Title: Welcome to CTRL+ALT+DH!
 template: splash.html
 URL: /
+save_as: index.html
 status: hidden
-save_as: index.html
 ```
 
 5. **Tags:** keywords can be added to pages to make the content more findable.
