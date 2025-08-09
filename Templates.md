@@ -6,6 +6,8 @@
 ### Location:
 - Templates are located in the **theme directory** in a *subdirectory* called **templates.**
 - For example, CTRL+ALT+DH's template files are in custom_theme > templates
+<img width="194" height="186" alt="Screenshot 2025-08-09 at 4 47 25 PM" src="https://github.com/user-attachments/assets/e372a7d9-47f9-4f71-9195-ce25983d1ea5" />
+
 
 ## Jinja
 - Jinja (now Jinja2) is a templating language used by Pelican to combine different components into a single page.
