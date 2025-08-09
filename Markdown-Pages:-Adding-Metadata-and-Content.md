@@ -20,13 +20,16 @@
 
 *For more tips, check out this [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet)*
 
+## Pages vs Posts
+ * **Posts:** pages with an associated date, such as journal articles, blog posts, or news stories.
+ * **Pages:** pages that are not temporal, such as the About, Contact Us, or Submissions page.
 
-## Markdown Frontmatter
-- The 'front matter' is located at the top of a Markdown page.
-- This is where the metadata content - or data about the page - lives. For instance, a journal article might include information about the authors, publication date, or issue number.
-- The metadata category name (like a variable) is *before the colon*, while the value comes after.
-- These categories are fully customizable.
-- For example, below we have created new categories for Citation and Issue.
+**Location:** Posts and Pages are stored in separate subdirectories within the Content folder.
+
+## Markdown Frontmatter aka Metadata
+- The Markdown 'front matter' is where the metadata content - or data about the page - lives. For instance, a journal article might have associated information about the authors, publication date, or issue number.
+- The frontmatter is located at the top of a Markdown page. The metadata category name (like a variable) is written *before the colon*, while the value comes after.
+- These categories are fully customizable. For example, below we have created new categories for Citation and Issue.
 
 ```
 Title: Introduction: Digital Dilemmas
@@ -40,16 +43,26 @@ Summary: Editorial for the Issue 2 of CTRL-ALT-DH: Digital Dilemmas.
 ```
 
 ### Special Metadata Categories
-- Certain metadata categories have special meaning in Python.
+- Certain metadata categories have special meaning in Pelican.
 
 1. **Slug:** the string of URL text after the domain name, used to identify an individual page.
-- In Pelican, the default slug is the title, but you can specify an alternate, shorter or more user-friendly name by specifying a slug.
+- In Pelican, the default slug is the title, but you can specify an alternate, more user-friendly name by specifying a slug.
 ```
 Title: Introduction: Digital Dilemmas
 Slug: intro-issue2
 ```
 
-2. **
+2. **URL:**
+
+3. **Tags:** 
+
+```
+```
+
+4. **Category:**
+- Unless the 
+
+
 
 - Templates are combined with Markdown pages (.md files).
 - You can use {{ }} to print metadata or content from a page or post (e.g. title, authors, date, etc.)
