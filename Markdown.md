@@ -52,28 +52,54 @@ Summary: Editorial for the Issue 9 of CTRL-ALT-DH: Digital Waste.
 ## Special Metadata Categories
 Certain metadata categories have special meaning in Pelican.
 
-1. **Slug:** the string of URL text after the domain name, used to identify an individual page. In Pelican, the default slug is the title, but you can specify an alternate, more user-friendly name by specifying a slug.
+1. **Template:** specifies the template used to generate the final webpage from the Markdown file. By default, For example, if you designed a custom splash page for the home page, you can specify 
+- By default, Pelican renders articles (posts) using article.html template and pages using page.html.
+- However, you can specify a custom template using the Template metadata setting. For example, often websites include a "splash page," which is a flashier design used to grab the visitor's attention. If you wanted to specify this custom template design for the welcome page, you can specify that using the template setting.
 ```
-Title: Introduction: Digital Dilemmas
+Title: Welcome to CTRL+ALT+DH!
+template: splash.html
+```
+
+2. **Slug:** the string of URL text after the domain name, used to identify an individual page. In Pelican, the default slug is the title, but you can override this setting with a custom, more readable one by defining a slug.
+```
+Title: Issue 2 Introduction: Digital Waste
 Slug: intro-issue2
 ```
 
-2. **URL:** specifies the location of the 
+3. **URL:** controls how users navigate the website, specifically by setting the URL path relative to the site root. In the example below, the Welcome page is set at the home page, which appears at the root of the site.
+```
+Title: Welcome to CTRL+ALT+DH!
+template: splash.html
+URL: /
+save_as: index.html
+```
+4. **save_as**: controls how the file is saved when Pelican generates the final HTML pages in the output folder. In the same example above, the Welcome page is written as output/index.html.
 
 ```
 Title: Welcome to CTRL+ALT+DH!
+template: splash.html
+URL: /
+save_as: index.html
+```
+5. **status: hidden**: hides the page from menus and feeds. For example, if you do not want the welcome page to show up as a separate menu category, you can set the status as hidden.
+
+```
+Title: Welcome to CTRL+ALT+DH!
+template: splash.html
 URL: /
 status: hidden
 save_as: index.html
 ```
 
-3. **Tags:** subject tags can be useful to make content more findable.
+5. **Tags:** keywords can be added to pages to make the content more findable.
+- Pelican can automatically generate individual HTML pages for each tag, using the TAGS_SAVE_AS setting in the pelicanconf.py config file. 
 
-4. **Category:** specifies subcategories within pages and posts.
-- For example, both the About Us, Team, and Contact pages might be sorted under the category About.
-- In Pelican, categories automatically set as Menu headings, unless you turn this option off (see: [[Pelican Config|Pelican Config]] wiki).
-- Categories can be particularly helpful when structuring more complex menus, with subheadings.
+6. **Category:** groups pages and posts together under additional categories.
+- For example, the About Us, Team, and Contact pages can be grouped under the About category.
+- Pelican can automatically set categories as Menu headings, using the DISPLAY_CATEGORIES_ON_MENU setting in the pelicanconf.py config file.
 
+7. **Date:** used to organize and categorize posts.
+*Note: While Pelican does not have have built-in functionality for scheduling posts, some users have found workarounds (For possible solutions, see: [This is a Scheduled Post](https://blog.ohheybrian.com/2024/03/this-is-a-scheduled-post/).
 
 # Markdown Content
 - In Markdown files, the written content is everything below the space after the metadata.
