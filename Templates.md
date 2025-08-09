@@ -74,7 +74,7 @@ For example, the parent template base.html contains these empty tags:
 # Dynamically Adding Markdown Metadata and Content
 - Templates are combined with Markdown pages (.md files).
 - In Jinja, double curly brackets {{ }} are used to *print the value* of the *variable* inside the brackets.
-- As discussed in the Markdown wiki, a Markdown page is comprised of frontmatter + content. Jinja treats these metadata categories and content like variables, and using the double-bracket syntax you can automatically select and add their contents to an HTML template.
+- As discussed in the [[Markdown wiki|Markdown]], a Markdown page is comprised of frontmatter + content. Jinja treats these metadata categories and content like variables, and using the double-bracket syntax you can automatically select and add their contents to an HTML template.
 
 ## Adding Metadata
 - To add article metadata, use this syntax, making sure to swap metadata_category with the actual category name:
