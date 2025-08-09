@@ -62,30 +62,13 @@ save_as: index.html
 
 3. **Tags:** subject tags can be useful to make content more findable.
 
-4. **Category:** specifies subcategories within pages and posts. For example, both the About Us, Team, and Contact pages might be categorized under the category About. Categories can be particularly helpful when structuring more complex menus, with subheadings.
+4. **Category:** specifies subcategories within pages and posts.
+- For example, both the About Us, Team, and Contact pages might be sorted under the category About.
+- In Pelican, categories automatically set as Menu headings, unless you turn this option off (see: [[Pelican Config|Pelican Config]] wiki).
+- Categories can be particularly helpful when structuring more complex menus, with subheadings.
 
 
-
-## Content
+# Markdown Content
 - In Markdown files, the written content is everything below the space after the metadata.
-- You can use Markdown syntax to format the text document: add basic styling to the font (bold, italics), add headings, lists, tables, URLs, and images
+- You can use Markdown syntax to format the text document: add basic styling to the font (bold, italics), add headings, lists, tables, URLs, and images.
 - You can also embed HTML and CSS stylesheets directly into your Markdown page, which allows you to add HTML tags and more complex styling.
-
-# Adding Markdown Metadata and Content
-- Templates are combined with Markdown pages (.md files).
-- You can use {{ }} to print metadata or content from a page or post (e.g. title, authors, date, etc.)
-- In Jinja, double curly brackets are used to *print the value* of the *variable* inside the brackets. As you'll see, the metadata categories and content are basically variables, whose contents are printed using the double-bracket syntax.
-
-## Metadata
-- To add article metadata, use the syntax {{ article.metadata.metadata_category }}, making sure to swap metadata_category with the actual category name.
-- Note: you can embed print statements within HMTL.
-- For example, here's how to print the value of the metadata category bio:
-```
-<div class="bio"><h3>Author Biography:</h3> <p>{{ article.metadata.bio }}</p></div>
-```
-
-## Adding Markdown Content
-- To add article content to your template, use this syntax:
-```
-{{ article.content }}
-```
