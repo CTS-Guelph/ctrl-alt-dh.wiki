@@ -73,4 +73,4 @@ save_as: index.html
 - You can use Markdown syntax to format the text document: add basic styling to the font (bold, italics), add headings, lists, tables, URLs, and images.
 - You can also embed HTML and CSS stylesheets directly into your Markdown page, which allows you to add HTML tags and more complex styling.
 
-*Learn How to [[Add Markdown Frontmatter and Content to a Template|Template]]*
+*Learn How to [[Add Markdown Frontmatter and Content to a Template|Templates#dynamically-adding-markdown-metadata-and-content]]*
