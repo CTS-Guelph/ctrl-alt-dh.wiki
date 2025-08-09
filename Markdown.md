@@ -39,14 +39,14 @@
 - Metadata categories are fully customizable. For example, below we have created new categories for Citation and Issue.
 
 ```
-Title: Introduction: Digital Dilemmas
-Slug: intro-issue2
-Date: 2025-12-03 10:20
-Issue: Issue 2
-Citation: Nelson, Grade, Amelia Flynn, and Joe Sutherland. "Editorial." Digital Dilemmas, special issue of Ctrl-Alt-DH, no. 2 (2025).
-Tags: ethics, technology, digital culture, editorial
-Authors: Grace Nelson, Amelia Flynn, Joe Sutherland
-Summary: Editorial for the Issue 2 of CTRL-ALT-DH: Digital Dilemmas.
+Title: Introduction: Digital Waste
+Slug: intro-issue5
+Date: 2030-12-03
+Issue: Issue 9
+Citation: McAllister, Avery, Jordan Tremblay, and Simone Cardinal. "Editorial." Digital Waste, special issue of Ctrl-Alt-DH, no. 9 (2030).
+Tags: identity, technology, digital culture, editorial
+Authors: Avery McAllister, Jordan Tremblay, Simone Cardinal
+Summary: Editorial for the Issue 9 of CTRL-ALT-DH: Digital Waste.
 ```
 
 ## Special Metadata Categories
