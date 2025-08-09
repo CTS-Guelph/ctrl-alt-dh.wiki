@@ -37,16 +37,17 @@
 - The frontmatter is located at the top of a Markdown page.
 - The metadata category name (like a variable) is written *before the colon*, while the value comes after. Multiple values can be separated by commas or semicolons.
 - Metadata categories are fully customizable. For example, below we have created new categories for Citation and Issue.
+*Note: metadata categories are also case insensitive. So, title can be written as Title or TITLE.*
 
 ```
-Title: Introduction: Digital Waste
-Slug: intro-issue5
-Date: 2030-12-03
-Issue: Issue 9
-Citation: McAllister, Avery, Jordan Tremblay, and Simone Cardinal. "Editorial." Digital Waste, special issue of Ctrl-Alt-DH, no. 9 (2030).
-Tags: identity, technology, digital culture, editorial
-Authors: Avery McAllister, Jordan Tremblay, Simone Cardinal
-Summary: Editorial for the Issue 9 of CTRL-ALT-DH: Digital Waste.
+title: Introduction: Digital Waste
+slug: intro-issue5
+date: 2030-12-03
+issue: Issue 9
+citation: Dornick, Gaal, Hari Seldon, Raych Foss. "Editorial." Digital Waste, special issue of Ctrl-Alt-DH, no. 9 (2030).
+tags: identity, technology, digital culture, editorial
+authors: Gaal Dornick, Hari Seldon, Raych Foss
+summary: Editorial for the Issue 9 of CTRL-ALT-DH: Digital Waste.
 ```
 
 ## Special Metadata Categories
@@ -56,21 +57,21 @@ Certain metadata categories have special meaning in Pelican.
 - By default, Pelican renders articles (posts) using article.html template and pages using page.html.
 - However, you can specify a custom template using the Template metadata setting. For example, often websites include a "splash page," which is a flashier design used to grab the visitor's attention. If you wanted to specify this custom template design for the welcome page, you can specify that using the template setting.
 ```
-Title: Welcome to CTRL+ALT+DH!
+title: Welcome to CTRL+ALT+DH!
 template: splash.html
 ```
 
 2. **Slug:** the string of URL text after the domain name, used to identify an individual page.
 - In Pelican, the default slug is the title, but you can override this setting with a custom, more readable one by defining a slug.
 ```
-Title: Issue 2 Introduction: Digital Waste
-Slug: intro-issue2
+title: Issue 2 Introduction: Digital Waste
+slug: intro-issue2
 ```
 
 3. **URL:** controls how users navigate the website, specifically by setting the URL path relative to the site root.
 - In the example below, the Welcome page is set at the home page, which appears at the root of the site.
 ```
-Title: Welcome to CTRL+ALT+DH!
+title: Welcome to CTRL+ALT+DH!
 template: splash.html
 URL: /
 ```
@@ -78,7 +79,7 @@ URL: /
 - In the same example, the Welcome page is written as output/index.html.
 
 ```
-Title: Welcome to CTRL+ALT+DH!
+title: Welcome to CTRL+ALT+DH!
 template: splash.html
 URL: /
 save_as: index.html
@@ -87,7 +88,7 @@ save_as: index.html
 - For example, if you do not want the welcome page to show up as a separate menu category, you can set the status as hidden.
 
 ```
-Title: Welcome to CTRL+ALT+DH!
+title: Welcome to CTRL+ALT+DH!
 template: splash.html
 URL: /
 save_as: index.html
@@ -97,12 +98,32 @@ status: hidden
 5. **Tags:** keywords can be added to pages to make the content more findable.
 - Pelican can automatically generate individual HTML pages for each tag, using the TAGS_SAVE_AS setting in the pelicanconf.py config file. 
 
+```
+title: Issue 6 Introduction: Digital Waste
+slug: intro-issue2
+tags: editorial, environment, e-waste, digital materiality
+```
+
 6. **Category:** groups pages and posts together under additional categories.
 - For example, the About Us, Team, and Contact pages can be grouped under the About category.
 - Pelican can automatically set categories as Menu headings, using the DISPLAY_CATEGORIES_ON_MENU setting in the pelicanconf.py config file.
+```
+Title: Contact Us
+Category: About
+Slug: contact
+```
 
 7. **Date:** used to organize and categorize posts.
+- The modified category can optionally be used to indicate when an article was last edited.
 *Note: While Pelican does not have have built-in functionality for scheduling posts, some users have found workarounds (For possible solutions, see: [This is a Scheduled Post](https://blog.ohheybrian.com/2024/03/this-is-a-scheduled-post/).
+
+```
+Authors: Gaal Dornick
+Title: Call for Papers: CTRL+ALT+DH Journal, special issue Digital Waste
+Date: 2027-10-14
+Modified: 2027-10-24
+Category: news
+```
 
 # Markdown Content
 - The bulk of your Markdown file will be the actual written content of the page or post.
