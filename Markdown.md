@@ -2,7 +2,7 @@
 *For more tips, see the [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet)*
 
 - Markdown is a lightweight coding language used to format plaintext documents - like simple HTML for bloggers!
-- For example: here is an ordered list in HTML:
+- For example, here is an ordered list written in HTML.
 ```
 <ul>
 <li>apples</li>
@@ -10,20 +10,27 @@
 <li>oranges</li>
 </ul>
 ```
-- The same ordered list written in Markdown:
+- Here is the same ordered list written in Markdown. As you can see, it is much simpler.
 ```
 - apples
 - bananas
 - oranges
 ```
-- When the website is generated, the Markdown files are converted into HTML.
+- When Pelican generates the static site, the Markdown files are converted into HTML.
 
+![alt](https://mdg.imgix.net/assets/images/markdown-flowchart.png?auto=format&fit=clip&q=40&w=1080)
 
-### Pages vs Posts
+*Image source: [https://www.markdownguide.org/getting-started/](https://www.markdownguide.org/getting-started/)*
+
+## Pages vs Posts
  * **Posts:** pages with an associated date, such as journal articles, blog posts, or news stories.
  * **Pages:** pages that are not temporal, such as the About, Contact Us, or Submissions page.
 
-**Location:** Posts and Pages are stored in separate subdirectories within the Content folder.
+### Location:
+- Posts and Pages are located in the **content directory** in separate *subdirectories* called **Pages** and **Posts**.
+
+<img width="166" height="137" alt="Screenshot 2025-08-09 at 3 22 51 PM" src="https://github.com/user-attachments/assets/8b55da52-d9e7-47a0-bd01-1c4fd159952e" />
+
 
 # Markdown Frontmatter aka Metadata
 - The Markdown 'front matter' is where the metadata content - or data about the page - lives. For instance, a journal article might have associated information about the authors, publication date, or issue number.
