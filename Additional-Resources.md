@@ -1,6 +1,7 @@
 ## Pelican
 - [Installing Pelican](https://docs.getpelican.com/en/latest/install.html)
 - [Official Documentation](https://docs.getpelican.com/en/latest/)
+- [Step By Step Guide To Setup a Web Site Using Pelican and GitPages](https://antonellocalamea.medium.com/step-by-step-guide-to-setup-a-web-site-using-pelican-and-gitpages-5de976ae44cb) by Antonello Calamea
 
 ## Jinja2
 - [Official Documentation](https://jinja.palletsprojects.com/en/stable/templates/)
