@@ -71,15 +71,17 @@ For example, the parent template base.html contains these empty tags:
   {{ article.content }}
 </div>
 ```
-# Adding Markdown Metadata and Content
+# Dynamically Adding Markdown Metadata and Content
 - Templates are combined with Markdown pages (.md files).
-- You can use {{ }} to print metadata or content from a page or post (e.g. title, authors, date, etc.)
-- In Jinja, double curly brackets are used to *print the value* of the *variable* inside the brackets. As you'll see, the metadata categories and content are basically variables, whose contents are printed using the double-bracket syntax.
+- In Jinja, double curly brackets {{ }} are used to *print the value* of the *variable* inside the brackets.
+- As discussed in the Markdown wiki, a Markdown page is comprised of frontmatter + content. Jinja treats these metadata categories and content like variables, and using the double-bracket syntax you can automatically select and add their contents to an HTML template.
 
-## Metadata
-- To add article metadata, use the syntax {{ article.metadata.metadata_category }}, making sure to swap metadata_category with the actual category name.
-- Note: you can embed print statements within HMTL.
-- For example, here's how to print the value of the metadata category bio:
+## Adding Metadata
+- To add article metadata, use this syntax, making sure to swap metadata_category with the actual category name:
+```
+{{ article.metadata.metadata_category }}
+```
+You can also embed print statements directly within HMTL. For example, here's how to print the value of the metadata category bio:
 ```
 <div class="bio"><h3>Author Biography:</h3> <p>{{ article.metadata.bio }}</p></div>
 ```
