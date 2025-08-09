@@ -105,7 +105,8 @@ status: hidden
 *Note: While Pelican does not have have built-in functionality for scheduling posts, some users have found workarounds (For possible solutions, see: [This is a Scheduled Post](https://blog.ohheybrian.com/2024/03/this-is-a-scheduled-post/).
 
 # Markdown Content
-- In Markdown files, the written content is everything below the space after the metadata.
+- The bulk of your Markdown file will be the actual written content of the page or post.
+- In Markdown, everything below the space after the frontmatter is treated as the main content.
 - You can use Markdown syntax to format the text document: add basic styling to the font (bold, italics), add headings, lists, tables, URLs, and images.
 - You can also embed HTML and CSS stylesheets directly into your Markdown page, which allows you to add HTML tags and more complex styling.
 
