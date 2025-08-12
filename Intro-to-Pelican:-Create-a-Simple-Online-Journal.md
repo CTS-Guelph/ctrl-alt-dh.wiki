@@ -95,7 +95,7 @@ THEME = 'pelican-hyde'
 
 5. As before, to see the changes, rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
 
-# Modify the Theme
+# Add Content
 
 ## Add a Journal Icon
 
