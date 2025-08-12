@@ -19,17 +19,16 @@ cd ~/desktop/my-journal
 
 **3. Create your first project**
 
-Run the following command to create a skeleton version of your site. 
+* a) Run the following command to create a skeleton version of your site. 
 ```
 pelican-quickstart 
 ```
-Answer the questions about your site (e.g. title), accordingly.
+* b) Answer the questions about your site (e.g. title), accordingly.
 
 **4. Create your first journal article**
 
-In the directory articles, create a new document titled my-first-article.md 
-Copy and paste the following info into the document.
-Then save the file as **my-first-article.md**.
+* a) In Content > articles, create a new document titled **my-first-article.md** 
+* b) Copy and paste the following info into the document, and then save the file.
 ```
 Title: My First Review
 Category: Issue 1
@@ -43,7 +42,7 @@ Today, we'll be learning how to customize a theme to create a basic journal.
 
 **5. Generate your site**
 
-In terminal, run the following command:
+In Terminal/Command Line, run the following command:
 
 ```
 pelican content
@@ -51,12 +50,12 @@ pelican content
 
 **6. Preview your site**
 
-In terminal, open a second tab and run following command:
+In Terminal/Command Line, **open a separate second tab** and run following command:
 
 ```
 pelican --listen 
 ```
-Open a browser (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
+7. **Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
 If all is well, you should see your new website!
 
 # Switch Default Themes
@@ -66,7 +65,7 @@ If you would like to customize these themes, you can download the source code vi
 
 You can change themes using the peliconconf.py file settings. 
 
-1. Try it! Add this line to your Config file.
+1. Try it! Add this line to your **Config file**.
 
 ```
 THEME = 'notmyidea.” 
@@ -77,18 +76,16 @@ THEME = 'notmyidea.”
 
 There is a community-run repository of custom themes, which you can find here: [Pelican Themes](https://github.com/getpelican/pelican-themes).
 
-Let's try it!
-
 1. Download the custom Hyde theme: [https://github.com/jvanz/pelican-hyde](https://github.com/jvanz/pelican-hyde).
-On the GitHub page, click on Code > Download Zip.
+On the GitHub page, click on **Code > Download Zip**.
 
 _*Note: if you clone the theme, git will treat it as a submodule, which can cause problems when versioning your website, since it automatically is treated as a "hidden" file and overlooked. If that's the case, when attempting to deploy the website, you may get this error: unable to locate theme. For this reason, it can be simpler to just download the zip file._
 
-2. Once the folder is downloaded, unzip it.
+2. Once the folder is downloaded, **unzip it**.
 
-3. Then, in your main website directory create a new folder called **themes** and move the pelican-hyde subfolder folder inside.
+3. Then, in your main website directory **create a new folder** called **themes** and move the pelican-hyde subfolder folder inside.
 
-4. In the peliconconf.py file, change this line to the new theme:
+4. In the peliconconf.py file, **change this line** to the new theme:
 
 ```
 THEME = 'pelican-hyde'
@@ -102,22 +99,24 @@ THEME = 'pelican-hyde'
 
 Choose an image file (can be anything!) and add it to your images folder.
 
-On the Config page, add the following line:
+* On the Config page, add the following line:
 
 ```
 PROFILE_IMAGE = "capybara.png" 
 ```
 
 ## Add a Description
-Add this additional line, just underneath the first:
+
+* Add this additional line, just underneath the first:
 
 ```
 BIO = "A journal about Capybara Life."
 ```
 
 ## Add an About Page
-Navigate to the content > pages folder.
-Create a new file called about.md, and paste the following contents into the file:
+
+1. Navigate to the **content > pages** folder.
+2. Create a new file called **about.md**, and **paste the following contents** into the file:
 
 ```
 Title: About
@@ -134,7 +133,7 @@ Pelican distinguishes between regular **pages**, like the About page we just cre
 
 Let's create a second post.
 
-Navigate to the content > posts folder, and paste the following content:
+* Navigate to the content > posts folder, and paste the following content:
 
 ```
 Title: Life in the Slow Lane
@@ -157,7 +156,7 @@ Alternatively, you can customize the menu and add your own titles and url.
 For our Capybara Journal, we've sorted our articles into issues using the metadata field category. We can automatically add these categories to the menu using DISPLAY_PAGES_ON_MENU Config setting. However, we'd also like to control the order of the menu items and place the issues after the about.md page. For that, we need to hard code the menu. So, let's do that.
 
 
-On the Config page, add the following lines:
+* On the Config page, add the following lines:
 
 ```
 # Save pages at the top level instead of /pages/
@@ -181,11 +180,11 @@ MENUITEMS = [
 ```
 _Note: In Pelican, menuitems is an order list or tuple, which contains a title and a URL. In this case, we have concatenated the SITEURL to the page name. Notice that we're linking to about.html, not about.md. This is because when Pelican generates the site (using the pelican content command), the markdown files are transformed into html and placed in the output folder._
 
-# Add Social Media Icons
+## Add Social Media Icons
 
 The sidebar template (sidebar.html) automatically generates a social media contact list, using info from the Config file.
 
-On the Config page, fill in the social widget with this content:
+* On the Config page, fill in the social widget with this content:
 ```
 # Social widget 
 
@@ -288,12 +287,12 @@ Initialized empty Git repository in /Users/cmiya/Documents/pelican-project
 
 7. Then, click **Push to origin**.
 
-<img width="500" height="344" alt="Screenshot 2025-08-12 at 12 21 02 PM" src="https://github.com/user-attachments/assets/7dfa91d5-a11f-4424-9b31-509cf34f8b70" />
+<img width="500" alt="Screenshot 2025-08-12 at 12 21 02 PM" src="https://github.com/user-attachments/assets/7dfa91d5-a11f-4424-9b31-509cf34f8b70" />
 
 
 8. Once you’ve done that, you can click on this link to see your new website folder, which has been uploaded to GitHub.
 
-<img width="500" height="161" alt="Screenshot 2025-08-12 at 12 20 26 PM" src="https://github.com/user-attachments/assets/7321e681-6d8b-4dc2-838e-b2b3bb94d53b" />
+<img width="500" alt="Screenshot 2025-08-12 at 12 20 26 PM" src="https://github.com/user-attachments/assets/7321e681-6d8b-4dc2-838e-b2b3bb94d53b" />
 
 # Build and Host your Website Live
 
@@ -308,7 +307,7 @@ Initialized empty Git repository in /Users/cmiya/Documents/pelican-project
 
 2. Go to the Actions tab on your repository.
 
-* a) Start a New workflow and click Create Your Own. 
+* a) Start a **New workflow** and click **Create Your Own**. 
 
 * b) Copy and paste in the text below:
 
@@ -338,4 +337,4 @@ d) Then click **Commit changes**.
 
 Your website should automatically build and be hosted live. You can find the URL for your website, under Settings > Pages.
 
-<img width="600" height="214" alt="Screenshot 2025-08-12 at 12 26 59 PM" src="https://github.com/user-attachments/assets/f4f9177b-8133-4bb4-8282-76fc7e0ad143" />
+<img width="600" alt="Screenshot 2025-08-12 at 12 26 59 PM" src="https://github.com/user-attachments/assets/f4f9177b-8133-4bb4-8282-76fc7e0ad143" />
