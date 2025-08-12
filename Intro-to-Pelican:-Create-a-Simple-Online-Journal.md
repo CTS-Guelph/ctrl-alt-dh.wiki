@@ -35,6 +35,7 @@ Category: Issue 1
 Date: 2025-08-16
 Author: Hazel
 Tags: pelican, workshop
+
 ## Journal Workshop 
 
 Today, we'll be learning how to customize a theme to create a basic journal. 
