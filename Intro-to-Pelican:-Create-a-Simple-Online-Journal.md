@@ -305,7 +305,7 @@ Initialized empty Git repository in /Users/cmiya/Documents/pelican-project
 
 <img width="600" alt="Screenshot 2025-08-12 at 12 20 26 PM" src="https://github.com/user-attachments/assets/7321e681-6d8b-4dc2-838e-b2b3bb94d53b" />
 
-# Build and Host your Website Live
+## Build and Host your Website Live
 
 1. In GitHub, go to the **Settings** tab on your repository. 
 
@@ -344,7 +344,7 @@ c) Name the file **pelican.yml**.
 
 d) Then click **Commit changes**.
 
-# Check that Website Was Successfully Deployed
+## Check that Website Was Successfully Deployed
 
 Your website should automatically build and be hosted live. You can find the URL for your website, under Settings > Pages.
 
