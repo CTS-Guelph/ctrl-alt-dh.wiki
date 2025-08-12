@@ -55,7 +55,8 @@ In Terminal/Command Line, **open a separate second tab** and run following comma
 ```
 pelican --listen 
 ```
-7. **Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
+Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
+
 If all is well, you should see your new website!
 
 # Customize Theme
