@@ -136,6 +136,7 @@ Capybara's are known for their calm and relaxing demeanor, as captured in their 
 **Add a Menu **
 
 On the pelicanconf.py page, add the following lines:
+
 ```
 # Save pages at the top level instead of /pages/
 PAGE_URL = '{slug}.html'
