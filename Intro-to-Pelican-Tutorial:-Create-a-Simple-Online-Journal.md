@@ -181,4 +181,52 @@ MENUITEMS = [
 ```
 _Note: In Pelican, menuitems is an order list or tuple, which contains a title and a URL. In this case, we have concatenated the SITEURL to the page name. Notice that we're linking to about.html, not about.md. This is because when Pelican generates the site (using the pelican content command), the markdown files are transformed into html and placed in the output folder._
 
+# Add Social Media Icons
+
+The sidebar template (sidebar.html) automatically generates a social media contact list, using info from the Config file.
+
+On the Config page, fill in the social widget with this content:
+```
+# Social widget 
+
+SOCIAL = ( 
+("email", "capybarajourno@gmail.com"), 
+("github", "https://github.com/cmiya"), 
+("bluesky", "https://bsky.app/"), 
+("linkedin", "https://www.linkedin.com/"),
+)
+```
+
+Uh oh! The links work, but currently there is nothing to click on. Let's use the Font Awesome icon library to grab social media icons.
+
+_For more Font Awesome tips, see: [https://fontawesome.com/v4/get-started/](https://fontawesome.com/v4/get-started/)._
+
+1. Navigate to the pelican-hyde > templates folder, and open the file **base.html**. This is the blueprint template for your website pages, which you can add content to and customize using the child templates.
+
+2. In the head section of base.html, add the following link to the Font Awesome 4.7’s library of icons: 
+
+```
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+```
+
+3. Next, open the child template **sidebar.html**. Find the nav class “sidebar-social”, and copy and paste the following lines to replace the original code:
+
+```
+		<nav class="sidebar-social">
+			{% for name, link in SOCIAL %}
+			  {% if name == 'email' %}
+				<a class="sidebar-social-item" href="mailto:{{ link }}"><i class="fa-solid fa-envelope"></i></a>
+			  {% elif key in ACADEMICON_KEYS %}
+				<a class="sidebar-social-item" href="{{ link }}" target="_blank" rel="me noopener"><i class="ai ai-{{ key }}"></i></a>
+			  {% else %}
+				{# Brands like github / tiktok / bluesky #}
+				<a class="sidebar-social-item" href="{{ link }}" target="_blank" rel="me noopener">
+				  <i class="fa-brands fa-{{ name }}"></i>
+				</a>
+			  {% endif %}
+			{% endfor %}
+		  </nav>
+```
+
+4. We’re done! To see your changes, in Terminal run **pelican content** and refresh http://localhost:8000/.
 
