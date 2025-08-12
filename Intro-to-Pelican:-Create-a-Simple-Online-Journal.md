@@ -70,7 +70,7 @@ You can change themes using the peliconconf.py file settings.
 ```
 THEME = 'notmyidea.” 
 ```
-2. To see the changes, in Terminal rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
+2. To see the changes, in Terminal/Command Line rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
 
 # Download a custom theme
 
@@ -96,6 +96,8 @@ THEME = 'pelican-hyde'
 # Modify the Theme
 
 ## Add a Journal Icon
+
+<img width="288" height="379" alt="Screenshot 2025-08-12 at 12 45 26 PM" src="https://github.com/user-attachments/assets/c46e2f41-84cb-4cac-b1d9-6e63b7bd75e5" />
 
 Choose an image file (can be anything!) and add it to your images folder.
 
@@ -133,7 +135,8 @@ Pelican distinguishes between regular **pages**, like the About page we just cre
 
 Let's create a second post.
 
-* Navigate to the content > posts folder, and paste the following content:
+1. Navigate to the content > posts folder.
+2. Create a new file called **second-article.md**, and **paste the following contents** into the file:
 
 ```
 Title: Life in the Slow Lane
@@ -146,6 +149,9 @@ Capybara's are known for their calm and relaxing demeanor, as captured in their 
 ```
 
 ## Add a Menu
+
+<img width="316" height="518" alt="Screenshot 2025-08-12 at 12 39 34 PM" src="https://github.com/user-attachments/assets/a18db344-f80c-4023-a59c-343ed081fb9a" />
+
 
 Now, let's add a navigation menu.
 
@@ -181,6 +187,9 @@ MENUITEMS = [
 _Note: In Pelican, menuitems is an order list or tuple, which contains a title and a URL. In this case, we have concatenated the SITEURL to the page name. Notice that we're linking to about.html, not about.md. This is because when Pelican generates the site (using the pelican content command), the markdown files are transformed into html and placed in the output folder._
 
 ## Add Social Media Icons
+
+<img width="304" height="236" alt="Screenshot 2025-08-12 at 12 40 55 PM" src="https://github.com/user-attachments/assets/1b97b407-2c3a-48dc-af15-3fd622dcf62a" />
+
 
 The sidebar template (sidebar.html) automatically generates a social media contact list, using info from the Config file.
 
@@ -283,16 +292,16 @@ Initialized empty Git repository in /Users/cmiya/Documents/pelican-project
 
 6. Next, **click Commit file(s) to main**.
 
-<img width="503" height="425" alt="Screenshot 2025-08-12 at 12 22 04 PM" src="https://github.com/user-attachments/assets/089957fb-43d6-451b-833b-6c609a4e7018" />
+<img width="400" alt="Screenshot 2025-08-12 at 12 22 04 PM" src="https://github.com/user-attachments/assets/089957fb-43d6-451b-833b-6c609a4e7018" />
 
 7. Then, click **Push to origin**.
 
-<img width="500" alt="Screenshot 2025-08-12 at 12 21 02 PM" src="https://github.com/user-attachments/assets/7dfa91d5-a11f-4424-9b31-509cf34f8b70" />
+<img width="600" alt="Screenshot 2025-08-12 at 12 21 02 PM" src="https://github.com/user-attachments/assets/7dfa91d5-a11f-4424-9b31-509cf34f8b70" />
 
 
 8. Once you’ve done that, you can click on this link to see your new website folder, which has been uploaded to GitHub.
 
-<img width="500" alt="Screenshot 2025-08-12 at 12 20 26 PM" src="https://github.com/user-attachments/assets/7321e681-6d8b-4dc2-838e-b2b3bb94d53b" />
+<img width="600" alt="Screenshot 2025-08-12 at 12 20 26 PM" src="https://github.com/user-attachments/assets/7321e681-6d8b-4dc2-838e-b2b3bb94d53b" />
 
 # Build and Host your Website Live
 
