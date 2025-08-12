@@ -230,3 +230,112 @@ _For more Font Awesome tips, see: [https://fontawesome.com/v4/get-started/](http
 
 4. We’re done! To see your changes, in Terminal run **pelican content** and refresh http://localhost:8000/.
 
+# Deploy Website on GitHub Pages
+
+## Create a GitHub account + install GitHub Desktop
+
+1. Create a GitHub Account: https://github.com/  
+2. Install GitHub Desktop: https://github.com/apps/desktop 
+
+## Update Config file
+
+In the Config file, fill in the following content. Make sure to replace the username with your actual GitHub username, and check that the subdomain (in this example my-journal) matches the name of your main website folder.
+
+```
+SITEURL = "https://username.github.io/my-journal"
+FEED_DOMAIN = SITEURL
+RELATIVE_URLS = False
+
+PATH = 'content'
+
+```
+
+## Ready Your Website for Git
+First, you need to convert your main website folder into a Git Repository. This will give you new abilities: like saving the version history.
+
+1. Open the Command Line/Terminal window, and if needed navigate to the main folder where you are storing your static website files.
+
+2. Then, to initialize your Git Repository (convert a normal folder into a Git repo), run the following command:
+```
+git init
+```
+If successful, you should receive a message that says something like:
+```
+Initialized empty Git repository in /Users/cmiya/Documents/pelican-project
+```
+
+## Upload (“Push”) Website to GitHub
+
+1. Open GitHub Desktop, and **sign in** with your **GitHub Account**. 
+
+2. Then in GitHub Desktop, go to **File > Add Local Repository**. 
+
+3. Then, add the **main folder** of your website. 
+
+4. Once there, you’ll need to Commit the new content, which gets it ready to send to GitHub. 
+
+* a) In the top left, **check off each list of changes**. 
+
+* b) Then, in the bottom left, **add a title** (eg. First Commit). 
+
+* c) Finally, **add a short description** of the new changes (e.g. New website to be hosted on GitHub). 
+
+5. At the top right, click **Publish Repository**.
+
+6. Next, **click Commit file(s) to main**.
+
+<img width="503" height="425" alt="Screenshot 2025-08-12 at 12 22 04 PM" src="https://github.com/user-attachments/assets/089957fb-43d6-451b-833b-6c609a4e7018" />
+
+7. Then, click **Push to origin**.
+
+<img width="500" height="344" alt="Screenshot 2025-08-12 at 12 21 02 PM" src="https://github.com/user-attachments/assets/7dfa91d5-a11f-4424-9b31-509cf34f8b70" />
+
+
+8. Once you’ve done that, you can click on this link to see your new website folder, which has been uploaded to GitHub.
+
+<img width="500" height="161" alt="Screenshot 2025-08-12 at 12 20 26 PM" src="https://github.com/user-attachments/assets/7321e681-6d8b-4dc2-838e-b2b3bb94d53b" />
+
+# Build and Host your Website Live
+
+1. In GitHub, go to the **Settings** tab on your repository. 
+
+* a) Click **Pages** under **Code and automation**. 
+
+* b) Change **Source** under **Build and deployment** from Deploy from a branch to **GitHub Actions**.
+
+<img width="353" height="162" alt="Screenshot 2025-08-12 at 12 24 56 PM" src="https://github.com/user-attachments/assets/e0a6cb40-089b-46d8-8f40-6ec7ee5cb511" />
+
+
+2. Go to the Actions tab on your repository.
+
+* a) Start a New workflow and click Create Your Own. 
+
+* b) Copy and paste in the text below:
+
+```
+name: Deploy to GitHub Pages
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+jobs:
+  deploy:
+    uses: "getpelican/pelican/.github/workflows/github_pages.yml@main"
+    permissions:
+      contents: "read"
+      pages: "write"
+      id-token: "write"
+    with:
+      settings: "publishconf.py"
+      requirements: "pelican[markdown]"
+```
+
+c) Name the file **pelican.yml**.
+
+d) Then click **Commit changes**.
+
+# Check that Website Was Successfully Deployed
+
+Your website should automatically build and be hosted live. You can find the URL for your website, under Settings > Pages.
+
+<img width="600" height="214" alt="Screenshot 2025-08-12 at 12 26 59 PM" src="https://github.com/user-attachments/assets/f4f9177b-8133-4bb4-8282-76fc7e0ad143" />
