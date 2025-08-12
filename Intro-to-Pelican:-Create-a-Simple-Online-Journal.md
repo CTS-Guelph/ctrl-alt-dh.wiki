@@ -58,7 +58,9 @@ pelican --listen
 7. **Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
 If all is well, you should see your new website!
 
-# Switch Default Themes
+# Customize Theme
+
+## Switch Default Themes
 
 Pelican has two default themes: simple and notmyidea.
 If you would like to customize these themes, you can download the source code via GitHub here: [Pelican's Default Themes](https://github.com/getpelican/pelican/tree/main/pelican/themes).
@@ -72,7 +74,7 @@ THEME = 'notmyidea.”
 ```
 2. To see the changes, in Terminal/Command Line rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
 
-# Download a custom theme
+## Download a custom theme
 
 There is a community-run repository of custom themes, which you can find here: [Pelican Themes](https://github.com/getpelican/pelican-themes).
 
