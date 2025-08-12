@@ -44,6 +44,7 @@ Today, we'll be learning how to customize a theme to create a basic journal.
 **5. Generate your site**
 
 In terminal, run the following command:
+
 ```
 pelican content
 ```
@@ -51,6 +52,7 @@ pelican content
 **6. Preview your site**
 
 In terminal, open a second tab and run following command:
+
 ```
 pelican --listen 
 ```
@@ -75,9 +77,10 @@ THEME = 'notmyidea.”
 
 There is a community-run repository of custom themes, which you can find here: [Pelican Themes](https://github.com/getpelican/pelican-themes).
 
-Let's try it! Download the custom Hyde theme, which can be found here: [https://github.com/jvanz/pelican-hyde](https://github.com/jvanz/pelican-hyde).
+Let's try it!
 
-1. On the GitHub page, click on Code > Download Zip.
+1. Download the custom Hyde theme: [https://github.com/jvanz/pelican-hyde](https://github.com/jvanz/pelican-hyde).
+On the GitHub page, click on Code > Download Zip.
 
 _*Note: if you clone the theme, git will treat it as a submodule, which can cause problems when versioning your website, since it automatically is treated as a "hidden" file and overlooked. If that's the case, when attempting to deploy the website, you may get this error: unable to locate theme. For this reason, it can be simpler to just download the zip file._
 
@@ -85,32 +88,37 @@ _*Note: if you clone the theme, git will treat it as a submodule, which can caus
 
 3. Then, in your main website directory create a new folder called **themes** and move the pelican-hyde subfolder folder inside.
 
-4. In the peliconconf.py file, change this line to the new theme: 
+4. In the peliconconf.py file, change this line to the new theme:
+
 ```
 THEME = 'pelican-hyde'
 ```
+
 5. As before, to see the changes, rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
 
 # Modify the Theme
 
-**Add a Journal Icon **
+## Add a Journal Icon
 
 Choose an image file (can be anything!) and add it to your images folder.
 
-On the Config Page, add this line: 
+On the Config page, add the following line:
+
 ```
 PROFILE_IMAGE = "capybara.png" 
 ```
 
-**Add a Description **
-In your pelicanconf.py file, add the following line:
+## Add a Description
+Add this additional line, just underneath the first:
+
 ```
 BIO = "A journal about Capybara Life."
 ```
 
-**Add an About Page **
-In the content > pages folder, create a new file called about.md.
-Paste the following text into the file.
+## Add an About Page
+Navigate to the content > pages folder.
+Create a new file called about.md, and paste the following contents into the file:
+
 ```
 Title: About
 slug: about
@@ -121,9 +129,14 @@ Summary: Description of the Capybara Life Journal
 All capybara’s, all the time.
 ```
 
-**Add a Second Article **
+## Add a Second Article
+Pelican distinguishes between regular **pages**, like the About page we just created, and date-specific **posts**, like journal articles or news stories.
 
+Let's create a second post.
 
+Navigate to the content > posts folder, and paste the following content:
+
+```
 Title: Life in the Slow Lane
 Category: Issue 2
 Date: 2019-10-20 11:20
@@ -133,9 +146,18 @@ Tags: leisure, health
 Capybara's are known for their calm and relaxing demeanor, as captured in their characteristic sleepy expression.
 ```
 
-**Add a Menu **
+## Add a Menu
 
-On the pelicanconf.py page, add the following lines:
+Now, let's add a navigation menu.
+
+In Pelican, you can use the Config settings to automatically add pages or categories to your website menu.
+
+Alternatively, you can customize the menu and add your own titles and url.
+
+For our Capybara Journal, we've sorted our articles into issues using the metadata field category. We can automatically add these categories to the menu using DISPLAY_PAGES_ON_MENU Config setting. However, we'd also like to control the order of the menu items and place the issues after the about.md page. For that, we need to hard code the menu. So, let's do that.
+
+
+On the Config page, add the following lines:
 
 ```
 # Save pages at the top level instead of /pages/
@@ -157,3 +179,6 @@ MENUITEMS = [
     ("Tags", SITEURL + "/tags.html"),
 ]
 ```
+_Note: In Pelican, menuitems is an order list or tuple, which contains a title and a URL. In this case, we have concatenated the SITEURL to the page name. Notice that we're linking to about.html, not about.md. This is because when Pelican generates the site (using the pelican content command), the markdown files are transformed into html and placed in the output folder._
+
+
