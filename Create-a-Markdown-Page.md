@@ -3,13 +3,13 @@ Choose a past assignment -- essay, blog, or creative work (zine, poem, short sto
 
 ### Skill Level: Beginner
 
-## 1. Open Dillinger
+## 1. Launch Dillinger
 
-Dillinger is a free, browser-based tool for creating and previewing Markdown documents. You can also export your work as a Markdown or HTML file and (if you like!) incorporate it into a static website.
+Dillinger is a free, browser-based tool for creating and previewing Markdown documents.
 
 * Open [Dillinger](https://dillinger.io/) and explore the tool.
 
-## 2. Create content
+## 2. Add content
 
 * Copy and paste your text into the window.
 
@@ -32,9 +32,7 @@ Dillinger is a free, browser-based tool for creating and previewing Markdown doc
 ![alt text](image.jpg)
 ```
 
-## 4. Add footnotes:
-* Embed a numbered reference note into your text.
-* At the bottom of the page, add your citation. Make sure the numbers match!
+* Add footnotes:
 
 ```
 Here's a simple footnote.[^1]
@@ -42,7 +40,7 @@ Here's a simple footnote.[^1]
 [^1]: Insert citation here.
 ```
 
-## 5. Enter frontmatter
+## 5. Add frontmatter
 
 The Markdown 'front matter' is where the metadata content - or data about the page - lives. For instance, a journal article might have associated information about the authors, publication date, or issue number.
 
@@ -59,3 +57,6 @@ category: abstract
 tags: minimal computing, publishing, digital humanities
 template: base.html
 ```
+
+## 6. Export Markdown file
+- Once finished, export your work as a Markdown file and (if you like!) incorporate it into a static website.
