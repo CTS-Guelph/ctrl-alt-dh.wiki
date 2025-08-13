@@ -2,6 +2,8 @@ Learn the basics of creating a simple online journal with the Pelican static sit
 
 _This tutorial was created for the Digital Pedagogy Institute 2025._
 
+### Skill Level: Advanced
+
 <img width="700" alt="Screenshot 2025-08-12 at 4 39 11 PM" src="https://github.com/user-attachments/assets/bb0726ca-62fd-4757-b2d8-ca349309519d" />
 
 
