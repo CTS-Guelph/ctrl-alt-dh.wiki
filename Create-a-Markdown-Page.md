@@ -31,3 +31,20 @@ Dillinger is a free, browser-based tool for creating and previewing Markdown doc
 ```
 ![alt text](image.jpg)
 ```
+
+## 4. Add footnotes
+```
+Here's a simple footnote.[^1]
+
+[^1]: Insert citation here.
+```
+
+## 5. Add frontmatter
+```
+title: Creating an Online Journal with Pelican
+authors: Chelsea Miya
+date: 08-14-2025
+category: abstract
+tags: minimal computing, publishing, digital humanities
+template: base.html
+```
