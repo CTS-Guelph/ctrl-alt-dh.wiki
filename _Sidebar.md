@@ -4,7 +4,14 @@
 ### [CSS Styling](https://github.com/cmiya/ctrl-alt-dh/wiki/CSS-Styling)
 ### Config File
 
-# Pelican Tutorial: Create a Simple Online Journal
+# Tutorials
+## Intro to Markdown (beginner)
+_Use Dillinger to edit, preview, and export a markdown document_
+### [Open Dillinger](https://github.com/cmiya/ctrl-alt-dh/wiki/Create-a-Markdown-Page#1-open-dillinger)
+### [Start styling](https://github.com/cmiya/ctrl-alt-dh/wiki/Create-a-Markdown-Page#3-start-styling)
+
+## Intro to Pelican (advanced)
+_Create a simple online journal_
 ### [Install Pelican](https://github.com/cmiya/ctrl-alt-dh/wiki/Intro-to-Pelican:-Create-a-Simple-Online-Journal#install-pelican)
 ### [Customize Theme](https://github.com/cmiya/ctrl-alt-dh/wiki/Intro-to-Pelican:-Create-a-Simple-Online-Journal#customize-theme)
 ### [Add Content](https://github.com/cmiya/ctrl-alt-dh/wiki/Intro-to-Pelican:-Create-a-Simple-Online-Journal#add-content)
