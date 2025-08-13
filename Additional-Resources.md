@@ -1,24 +1,26 @@
-## Pelican
+## Tools and Documentation
+
+### Pelican
 - [Installing Pelican](https://docs.getpelican.com/en/latest/install.html)
 - [Official Documentation](https://docs.getpelican.com/en/latest/)
 - [Step By Step Guide To Setup a Web Site Using Pelican and GitPages](https://antonellocalamea.medium.com/step-by-step-guide-to-setup-a-web-site-using-pelican-and-gitpages-5de976ae44cb) by Antonello Calamea
 
-## Jinja2
+### Jinja2
 - [Official Documentation](https://jinja.palletsprojects.com/en/stable/templates/)
 - [Primer on Templating with Jinja2](https://realpython.com/primer-on-jinja-templating/) by Philipp Acsany 
 
-## Markdown
+### Markdown
 - [Markdown Guide](https://www.markdownguide.org/)
 - [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
 
-## CSS
+### CSS
 - [MDN Web Docs_ CSS Styling Basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)
 
-## GitHub
+### GitHub
 - [Installing GitHub Desktop](https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop)
 - [Getting Started with GitHub Desktop](https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop)
 
-## GitHub Pages
+### GitHub Pages
 - [Tips for Publishing your Pelican website on GitHub Pages](https://docs.getpelican.com/en/latest/tips.html)
 - [Publishing on a Branch vs. GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
@@ -29,4 +31,4 @@
 Kirschenbaum, Matthew. 2023. “Hello Worlds.” The Chronicle of Higher Education, January 23, 2009. https://www.chronicle.com/article/hello-worlds/.
 * Risam, Roopika, and Alex Gil. 2022. “The Questions of Minimal Computing.” Digital Humanities Quarterly 16(2). https://www.digitalhumanities.org/dhq/vol/16/2/000646/000646.html.
 * Risam, Roopika, and Lee Skallerup Bessette. 2024. “Introduction: Minimal Computing and EdTech,” Learning, Media and Technology 49 (5): 747–54. https://doi.org/10.1080/17439884.2024.2435200.
-* Sayers, Jentery. “Minimal Definitions” [blog post]. https://jntry.work/mindefinitions/. 
+* Sayers, Jentery. “Minimal Definitions” [blog post]. https://jntry.work/mindefinitions/.
