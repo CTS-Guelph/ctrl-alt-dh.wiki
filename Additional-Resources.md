@@ -21,3 +21,12 @@
 ## GitHub Pages
 - [Tips for Publishing your Pelican website on GitHub Pages](https://docs.getpelican.com/en/latest/tips.html)
 - [Publishing on a Branch vs. GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+# Minimal Computing
+* Dombrowski, Quinn. 2022. “Minimizing Computing Maximizes Labor.” Digital Humanities Quarterly 16(2). https://www.digitalhumanities.org/dhq/vol/16/2/000594/000594.html.
+* Gil, Alex. 2015. “The User, the Learner and the Machines We Make.” GO:DH Minimal Computing, May 12, 2015, [http://go-dh.github.io/mincomp/thoughts/2015/05/21/user-vs-learner/​](http://go-dh.github.io/mincomp/thoughts/2015/05/21/user-vs-learner/%E2%80%8B).
+* Gil, Alex. 2022. “The Ecologies of Minimal Computing” [Blog Post]. Just Tech, 2022. https://doi.org/10.35650/JT.3021.d.2022.
+Kirschenbaum, Matthew. 2023. “Hello Worlds.” The Chronicle of Higher Education, January 23, 2009. https://www.chronicle.com/article/hello-worlds/.
+* Risam, Roopika, and Alex Gil. 2022. “The Questions of Minimal Computing.” Digital Humanities Quarterly 16(2). https://www.digitalhumanities.org/dhq/vol/16/2/000646/000646.html.
+* Risam, Roopika, and Lee Skallerup Bessette. 2024. “Introduction: Minimal Computing and EdTech,” Learning, Media and Technology 49 (5): 747–54. https://doi.org/10.1080/17439884.2024.2435200.
+* Sayers, Jentery. “Minimal Definitions” [blog post]. https://jntry.work/mindefinitions/. 
