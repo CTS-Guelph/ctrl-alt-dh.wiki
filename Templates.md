@@ -44,14 +44,12 @@ _Note: Unlike extends tags, block tags need both an **opening and closing tag**.
 
 - For example, in base.html the empty {% block content %}{% endblock %} opening and closing tags indicate where information from the child templates can be added.
 
-
-For example, the parent template base.html contains these empty tags:
 ```
 {% block content %}
 {% endblock %}
 ```
 - In the child template, these tags will be filled with additional information.
-- For example, the child template page.html has filled this block with additional information:
+- For example, in the child template page.html the {% block %} tags have been filled with additional information:
 ```
 {% block content %}
   <section id="content" class="body">
