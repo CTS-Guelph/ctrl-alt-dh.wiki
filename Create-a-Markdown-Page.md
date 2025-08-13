@@ -1,0 +1,33 @@
+# Instructions
+Choose a past assignment -- essay, blog, or creative work (zine, poem, short story, video essay, text-based game, podcast, or other multimedia work) -- and encode as a Markdown page. Creative works must include an artist statement (2-3 paragraphs), which explains and contextualizes your creative process using key concepts and readings from class.​
+
+### Skill Level: Beginner
+
+## 1. Open Dillinger
+
+Dillinger is a free, browser-based tool for creating and previewing Markdown documents. You can also export your work as a Markdown or HTML file and (if you like!) incorporate it into a static website.
+
+* Open [Dillinger](https://dillinger.io/) and explore the tool.
+
+## 2. Create content
+
+* Copy and paste your text into the window.
+
+## 3. Start styling!
+
+* Add headers
+```
+# This is a larger header
+## This is a medium header
+### This is a small header
+```
+
+* Add links
+```
+[title](https://www.example.com)
+```
+
+* Add an image
+```
+![alt text](image.jpg)
+```
