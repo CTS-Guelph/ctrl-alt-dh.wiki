@@ -1,4 +1,4 @@
-Learn the basics of creating a simple online journal with the Pelican static site generation using this step-by-step tutorial. In this lesson, we will walk-through how to 1) create a project, 2) customize the theme, and 3) add content including a sidebar menu, icon, and social media links.
+Learn the basics of creating a simple online journal with the Pelican static site generator using this step-by-step tutorial. In this lesson, we will walk-through how to 1) create a project, 2) customize the theme, and 3) add content including a sidebar menu, icon, and social media links.
 
 _This tutorial was created for the Digital Pedagogy Institute 2025._
 
@@ -9,14 +9,16 @@ _This tutorial was created for the Digital Pedagogy Institute 2025._
 
 _For detailed installation instructions, see: [https://docs.getpelican.com/en/latest/quickstart.html](https://docs.getpelican.com/en/latest/quickstart.html)._
 
-**1. Open Terminal**
+**1. Open Terminal/Command Line**
 
+- To install Pelican, run the following command by copying and pasting the code below and then hitting enter:
 ```
 python -m pip install "pelican[markdown]" 
 ```
 
 **2. Create a folder for your journal**
 
+- Next, run the following commands to create a folder for your website project:
 ```
 mkdir -p ~/desktop/my-journal 
 cd ~/desktop/my-journal 
@@ -48,7 +50,7 @@ Today, we'll be learning how to customize a theme to create a basic journal.
 
 **5. Generate your site**
 
-In Terminal/Command Line, run the following command:
+* In Terminal/Command Line, run the following command:
 
 ```
 pelican content
@@ -56,14 +58,14 @@ pelican content
 
 **6. Preview your site**
 
-In Terminal/Command Line, **open a separate second tab** and run following command:
+* 6.1 In Terminal/Command Line, **open a separate second tab** and run following command:
 
 ```
 pelican --listen 
 ```
 Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
 
-If all is well, you should see your new website!
+* 6.2 If all is well, you should see your new website!
 
 # Customize Theme
 
