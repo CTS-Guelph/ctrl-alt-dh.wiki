@@ -5,6 +5,8 @@ _This tutorial was created for the Digital Pedagogy Institute 2025._
 
 ### Skill Level: Beginner
 
+_For more Markdown tips, see the [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet/)._
+
 ## 1. Launch Dillinger
 
 Dillinger is a free, browser-based tool for creating and previewing Markdown documents.
