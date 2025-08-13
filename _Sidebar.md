@@ -18,6 +18,6 @@ _Create a simple online journal_
 * [Deploy website on GitHub Pages](https://github.com/cmiya/ctrl-alt-dh/wiki/Intro-to-Pelican:-Create-a-Simple-Online-Journal#deploy-website-on-github-pages)
 
 # Additional Resources
-* Tools and Documentation
-* Web Development Resources and Tutorials
-* Minimal Computing
+* [Tools and Documentation](https://github.com/cmiya/ctrl-alt-dh/wiki/Additional-Resources#tools-and-documentation)
+* [Web Development Resources and Tutorials](https://github.com/cmiya/ctrl-alt-dh/wiki/Additional-Resources#web-development-resources-and-tutorials)
+* [Minimal Computing](https://github.com/cmiya/ctrl-alt-dh/wiki/Additional-Resources#minimal-computing)
