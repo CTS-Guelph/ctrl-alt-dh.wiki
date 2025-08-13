@@ -15,31 +15,42 @@ Dillinger is a free, browser-based tool for creating and previewing Markdown doc
 
 ## 3. Start styling!
 
-* Add headers
+* Add headers:
 ```
 # This is a larger header
 ## This is a medium header
 ### This is a small header
 ```
 
-* Add links
+* Add links:
 ```
 [title](https://www.example.com)
 ```
 
-* Add an image
+* Add an image:
 ```
 ![alt text](image.jpg)
 ```
 
-## 4. Add footnotes
+## 4. Add footnotes:
+* Embed a numbered reference note into your text.
+* At the bottom of the page, add your citation. Make sure the numbers match!
+
 ```
 Here's a simple footnote.[^1]
 
 [^1]: Insert citation here.
 ```
 
-## 5. Add frontmatter
+## 5. Enter frontmatter
+
+The Markdown 'front matter' is where the metadata content - or data about the page - lives. For instance, a journal article might have associated information about the authors, publication date, or issue number.
+
+_Note: The frontmatter is like a set of guidelines for organizing and structuring the webpage. Once the website has been compiled, the frontmatter text (as written) will normally be invisible to the website visitors._
+
+* Add your front matter to the top of your Markdown page.
+* Spaces matter! Make sure each metadata entry is a single line with no spaces in between. Add a space _after_ the frontmatter; this indicates that everything after should be treated as the primary, written content.
+
 ```
 title: Creating an Online Journal with Pelican
 authors: Chelsea Miya
