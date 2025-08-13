@@ -1,4 +1,4 @@
-## Tools and Documentation
+# Tools and Documentation
 
 ### Pelican
 - [Installing Pelican](https://docs.getpelican.com/en/latest/install.html)
@@ -23,6 +23,16 @@
 ### GitHub Pages
 - [Tips for Publishing your Pelican website on GitHub Pages](https://docs.getpelican.com/en/latest/tips.html)
 - [Publishing on a Branch vs. GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+# Web Development Resources and Tutorials
+### Figma's Resource Library: [https://www.figma.com/resource-library/​](https://www.figma.com/resource-library/%E2%80%8B) 
+* UX Web Design App (paid), but with a great free library of resources for design-thinking and theory. ​
+### MDN Web Docs: [https://developer.mozilla.org/en-US/​](https://developer.mozilla.org/en-US/%E2%80%8B) 
+* Open learning resource for web developers by Mozilla, with documentation, news, and tutorials for HTML, CSS, JavaScript, and Web APIs.​
+### The Odin Project: [https://www.theodinproject.com/about​](https://www.theodinproject.com/about%E2%80%8B) 
+* Open-source lessons in web development.
+### W3Schools: [https://www.w3schools.com/​](https://www.w3schools.com/%E2%80%8B) 
+* Free tutorials and resources for learning code and web design with HTML, CSS, JavaScript, Python, SQL, Java, etc.
 
 # Minimal Computing
 * Dombrowski, Quinn. 2022. “Minimizing Computing Maximizes Labor.” Digital Humanities Quarterly 16(2). https://www.digitalhumanities.org/dhq/vol/16/2/000594/000594.html.
