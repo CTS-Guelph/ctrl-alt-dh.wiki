@@ -145,11 +145,11 @@ All capybara’s, all the time.
 ```
 
 ## Add a Second Article
-Pelican distinguishes between regular **pages**, like the About page we just created, and date-specific **posts**, like journal articles or news stories.
+Pelican distinguishes between regular **pages**, like the About page we just created, and date-specific **articles**, like journal articles or news stories.
 
-Let's create a second post.
+Let's create a second article.
 
-1. Navigate to the content > posts folder.
+1. Navigate to the content > articles folder.
 2. Create a new file called **second-article.md**, and **paste the following contents** into the file:
 
 ```
