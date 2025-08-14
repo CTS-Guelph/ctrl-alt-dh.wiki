@@ -61,14 +61,14 @@ pelican content
 
 **6. Preview your site**
 
-* 6.1 In Terminal/Command Line, **open a separate second tab** and run following command:
+* a) In Terminal/Command Line, **open a separate second tab** and run following command:
 
 ```
 pelican --listen 
 ```
 Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
 
-* 6.2 If all is well, you should see your new website!
+* b) If all is well, you should see your new website!
 
 # Customize Theme
 
