@@ -79,7 +79,7 @@ If you would like to customize these themes, you can download the source code vi
 
 You can change themes using the peliconconf.py file settings. 
 
-1. Try it! Add this line to your **Config file**.
+1. Try it! Add this line to your **Config file** (pelicanconf.py).
 
 ```
 THEME = 'notmyidea'
