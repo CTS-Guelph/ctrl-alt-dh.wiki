@@ -66,9 +66,9 @@ pelican content
 ```
 pelican --listen 
 ```
-Open a browser** (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
+* b) Open a browser (e.g. Firefox or Chrome), and navigate to: **http://localhost:8000/**
 
-* b) If all is well, you should see your new website!
+If all is well, you should see your new website!
 
 # Customize Theme
 
