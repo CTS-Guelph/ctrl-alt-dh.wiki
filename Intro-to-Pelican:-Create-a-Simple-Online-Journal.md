@@ -82,7 +82,7 @@ You can change themes using the peliconconf.py file settings.
 1. Try it! Add this line to your **Config file**.
 
 ```
-THEME = 'notmyidea” 
+THEME = 'notmyidea'
 ```
 2. To see the changes, in Terminal/Command Line rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
 
