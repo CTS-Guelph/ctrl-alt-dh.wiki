@@ -122,7 +122,7 @@ Choose an image to use as a page icon and **add the file to your images folder**
 * On the Config page, add the following line:
 
 ```
-PROFILE_IMAGE = "capybara.png" 
+PROFILE_IMAGE = "capybara.jpeg" 
 ```
 
 ## Add a Description
