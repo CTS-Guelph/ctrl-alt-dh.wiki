@@ -117,7 +117,7 @@ THEME = 'themes/pelican-hyde-master'
 
 <img width="288" height="379" alt="Screenshot 2025-08-12 at 12 45 26 PM" src="https://github.com/user-attachments/assets/c46e2f41-84cb-4cac-b1d9-6e63b7bd75e5" />
 
-Choose an image to use as a page icon and add the file to your images folder.
+Choose an image to use as a page icon and **add the file to your images folder**.
 
 * On the Config page, add the following line:
 
