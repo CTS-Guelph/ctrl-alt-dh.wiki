@@ -11,6 +11,9 @@ _This tutorial was created for the Digital Pedagogy Institute 2025._
 
 _For detailed installation instructions, see: [https://docs.getpelican.com/en/latest/quickstart.html](https://docs.getpelican.com/en/latest/quickstart.html)._
 
+# Install Visual Studio Code
+[https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+
 **1. Open Terminal/Command Line**
 
 - To install Pelican, run the following command by copying and pasting the code below and then hitting enter:
@@ -36,9 +39,10 @@ pelican-quickstart
 
 **4. Create your first journal article**
 
-* a) In the folder content, create three sufolders: articles, pages, and images.
-* b) In content > articles, create a new document titled **my-first-article.md** 
-* c) Copy and paste the following info into the document, and then save the file.
+* a) Open the project folder in Visual Studio Code.
+* b) In the folder content, create three subfolders: articles, pages, and images.
+* c) In content > articles, create a new document titled **my-first-article.md** 
+* d) Copy and paste the following info into the document, and then save the file.
 ```
 Title: My First Review
 Category: Issue 1
