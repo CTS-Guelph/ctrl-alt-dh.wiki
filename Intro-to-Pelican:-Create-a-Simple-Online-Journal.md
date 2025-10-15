@@ -106,7 +106,7 @@ _*Note: if you clone the theme, git will treat it as a submodule, which can caus
 4. In the peliconconf.py file, **change this line** to the new theme:
 
 ```
-THEME = 'pelican-hyde'
+THEME = 'themes/pelican-hyde-master'
 ```
 
 5. As before, to see the changes, rerun the command `pelican content` and refresh the http://localhost:8000/ browser page.
